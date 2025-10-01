@@ -54,6 +54,7 @@ export default function Home() {
     setFormData((prev) => ({ ...prev, [questionKey]: value }));
   };
 
+  // Form submission handler
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
